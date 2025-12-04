@@ -1,0 +1,19 @@
+{
+  "name": "treeview-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to display project tree structure with colors and Markdown export",
+  "main": "index.js",
+  "bin": {
+    "treeview": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["tree", "directory", "cli", "markdown"],
+  "author": "Thibaud Bouillie",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "clipboardy": "^4.0.0"
+  }
+}
